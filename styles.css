@@ -170,6 +170,44 @@ button {
   padding: 38px;
 }
 
+.hero-persona {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hero-persona-photo {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 1px solid rgba(211, 186, 140, 0.3);
+}
+
+.hero-persona-copy p {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.hero-persona-name {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+.hero-persona-role {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
 .why-image {
   overflow: hidden;
 }
@@ -635,6 +673,10 @@ h3 {
   .proof,
   .final-cta {
     padding: 28px;
+  }
+
+  .hero-persona {
+    margin-bottom: 14px;
   }
 
   .hero-actions,
