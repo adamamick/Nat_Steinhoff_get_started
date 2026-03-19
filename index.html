@@ -6,7 +6,7 @@
     <title>Casper Real Estate Start | Nat Steinhoff</title>
     <meta
       name="description"
-      content="A high-converting start-here landing page for buyers, sellers, and investors in Casper."
+      content="Book a strategy meeting with Nat Steinhoff for buying, selling, or investing in Casper."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,274 +17,100 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="site-bg"></div>
-
     <header class="site-header">
-      <div class="site-header-inner">
+      <div class="shell header-inner">
         <a class="brand" href="#top">
-          <img class="brand-mark" src="./logo.png" alt="Steinhoff and Co. logo" />
-          <span class="brand-copy">Steinhoff &amp; Co.</span>
+          <img src="./logo.png" alt="Steinhoff and Co logo" />
+          <span>Steinhoff &amp; Co.</span>
         </a>
         <nav class="site-nav" aria-label="Primary">
-          <a href="#how-it-works">How It Works</a>
-          <a href="#why-nat">Why Nat</a>
+          <a href="#book">Book</a>
           <a href="#proof">Proof</a>
+          <a href="#contact">Contact</a>
         </nav>
-        <a class="button button-primary header-cta" href="#book">Book a Meeting</a>
+        <a class="button button-primary" href="#book">Book a Meeting</a>
       </div>
     </header>
 
-    <main id="top" class="page-shell">
+    <main id="top">
       <section class="hero">
-        <div class="hero-copy reveal reveal-up">
-          <div class="hero-persona">
+        <div class="shell hero-wrap">
+          <div class="hero-media">
             <img
               src="./695A1204 copy.webp"
-              alt="Nat Steinhoff"
-              class="hero-persona-photo"
+              alt="Nat Steinhoff standing in front of a Casper home"
             />
-            <div class="hero-persona-copy">
-              <p class="hero-persona-name">Nat Steinhoff</p>
-              <p class="hero-persona-role">Casper Real Estate Advisor</p>
+            <div class="hero-overlay"></div>
+          </div>
+          <div class="hero-panel">
+            <p class="kicker">Casper Real Estate</p>
+            <h1>Buy, sell, or invest with a clear next step.</h1>
+            <p>
+              This page is built for one thing: helping you book the right
+              strategy conversation quickly.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#book">Book a Meeting</a>
+              <a class="button button-secondary" href="#proof">See Client Proof</a>
             </div>
           </div>
-          <p class="eyebrow">Casper Real Estate</p>
-          <h1>
-            Buy, sell, or invest in <span class="text-pop">Casper</span> with a
-            clear next step.
-          </h1>
-          <p class="hero-text">
-            Straight answers. Local insight. No pressure. This page is built to
-            help you book the right conversation quickly, not dig through a full
-            website.
+        </div>
+      </section>
+
+      <section id="book" class="shell booking">
+        <div class="booking-copy">
+          <p class="kicker">Primary Action</p>
+          <h2>Book your strategy call.</h2>
+          <p>
+            Buying, selling, commercial, or investor-focused, we will help you
+            get clear on the smartest next step for your situation.
           </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#book">Book a Meeting</a>
-            <a class="button button-secondary" href="#qualify">Start Here</a>
-          </div>
-
-          <div class="hero-points">
-            <article class="micro-card reveal reveal-up" style="--delay: 0.04s">
-              <strong>Buyer strategy</strong>
-              <span>Guidance on neighborhoods, value, and timing.</span>
-            </article>
-            <article class="micro-card reveal reveal-up" style="--delay: 0.08s">
-              <strong>Seller strategy</strong>
-              <span>Pricing, positioning, and stronger marketing.</span>
-            </article>
-            <article class="micro-card reveal reveal-up" style="--delay: 0.12s">
-              <strong>Investor focus</strong>
-              <span>Local insight for commercial and investment decisions.</span>
-            </article>
-          </div>
+          <ul>
+            <li>Fast response</li>
+            <li>Casper local guidance</li>
+            <li>No-pressure conversation</li>
+          </ul>
         </div>
-
-        <aside id="book" class="booking-card reveal reveal-up" style="--delay: 0.08s">
-          <p class="section-label">Book a Meeting</p>
-          <h2 data-booking-headline>Start with a quick strategy call.</h2>
-          <p class="lead" data-booking-helper>
-            Tell Nat what you need help with and book the right conversation.
-          </p>
-
-          <div class="booking-trust">
-            <span>Fast response</span>
-            <span>Casper local</span>
-            <span>No pressure</span>
+        <div class="booking-form" id="contact">
+          <p class="kicker">Booking Form</p>
+          <h3>Book your meeting here.</h3>
+          <div class="form-embed">
+            <p>Lofty form / calendar embed goes here</p>
           </div>
-
-          <div class="booking-form-shell">
-            <p class="form-note">Primary Call To Action</p>
-            <h3 data-booking-cta-label>Book your meeting here.</h3>
-            <div class="form-embed">
-              <p class="form-note">Lofty form or calendar embed goes here</p>
-              <span>
-                Replace this area with Nat's real booking form, calendar, or
-                Lofty embed.
-              </span>
-            </div>
-          </div>
-        </aside>
-      </section>
-
-      <section id="qualify" class="qualifier reveal reveal-up">
-        <div class="section-heading">
-          <p class="section-label">Start Here</p>
-          <h2>Help us route you to the right conversation.</h2>
-          <p class="section-intro">
-            Pick what best matches your situation. We will use it to point you
-            toward the best call.
-          </p>
-        </div>
-
-        <div class="qualifier-grid">
-          <button
-            class="qualifier-card"
-            type="button"
-            data-intent="Buyer"
-            data-intent-cta="Book a Buyer Strategy Call"
-          >
-            <span class="card-kicker">Buy</span>
-            <h3>Buyer</h3>
-            <p>Looking for the right home, better value, and guidance on timing.</p>
-          </button>
-          <button
-            class="qualifier-card"
-            type="button"
-            data-intent="Seller"
-            data-intent-cta="Book a Seller Strategy Call"
-          >
-            <span class="card-kicker">Sell</span>
-            <h3>Seller</h3>
-            <p>Need pricing strategy, better positioning, and a strong launch plan.</p>
-          </button>
-          <button
-            class="qualifier-card"
-            type="button"
-            data-intent="Commercial"
-            data-intent-cta="Book a Commercial Call"
-          >
-            <span class="card-kicker">Commercial</span>
-            <h3>Commercial</h3>
-            <p>Business property questions, site strategy, or owner guidance.</p>
-          </button>
-          <button
-            class="qualifier-card"
-            type="button"
-            data-intent="Investor"
-            data-intent-cta="Book an Investor Call"
-          >
-            <span class="card-kicker">Investor</span>
-            <h3>Investor</h3>
-            <p>Looking for opportunity, return potential, and market insight.</p>
-          </button>
-          <button
-            class="qualifier-card"
-            type="button"
-            data-intent="Browsing"
-            data-intent-cta="Book a Quick Intro"
-          >
-            <span class="card-kicker">Browse</span>
-            <h3>Just Exploring</h3>
-            <p>Still figuring things out and want answers before making a move.</p>
-          </button>
-        </div>
-
-        <div class="timeline-panel">
-          <div class="timeline-copy">
-            <p class="section-label">Timeline</p>
-            <h3>What is your timing?</h3>
-          </div>
-          <div class="timeline-options">
-            <button class="timeline-option" type="button" data-timeline="ASAP">ASAP</button>
-            <button class="timeline-option" type="button" data-timeline="30-90 days">30-90 days</button>
-            <button class="timeline-option" type="button" data-timeline="3-6 months">3-6 months</button>
-            <button class="timeline-option" type="button" data-timeline="Just exploring">Just exploring</button>
-          </div>
-          <p class="pathway-summary" data-pathway-summary>
-            Selected: <span>Nothing selected yet</span>
-          </p>
         </div>
       </section>
 
-      <section id="how-it-works" class="how-it-works reveal reveal-up">
-        <div class="section-heading">
-          <p class="section-label">How It Works</p>
-          <h2>Simple, practical, and built around your next move.</h2>
-        </div>
-        <div class="steps-grid">
-          <article class="step-card micro-card reveal reveal-up" style="--delay: 0.04s">
-            <span class="step-number">01</span>
-            <h3>Choose your lane</h3>
-            <p>Buyer, seller, commercial, investor, or just exploring.</p>
-          </article>
-          <article class="step-card micro-card reveal reveal-up" style="--delay: 0.08s">
-            <span class="step-number">02</span>
-            <h3>Book the call</h3>
-            <p>Pick the right conversation instead of guessing what to do next.</p>
-          </article>
-          <article class="step-card micro-card reveal reveal-up" style="--delay: 0.12s">
-            <span class="step-number">03</span>
-            <h3>Get a plan</h3>
-            <p>Walk away with clear next steps tailored to your situation.</p>
-          </article>
-        </div>
+      <section id="proof" class="shell proof">
+        <article>
+          <strong>Buyer + Seller</strong>
+          <span>Strategy-first guidance</span>
+        </article>
+        <article>
+          <strong>Commercial + Investor</strong>
+          <span>Clearer decisions, faster</span>
+        </article>
+        <article>
+          <strong>High-touch service</strong>
+          <span>Communication that stays clear</span>
+        </article>
+        <article>
+          <strong>Client feedback</strong>
+          <span>"Helped us navigate everything clearly."</span>
+        </article>
       </section>
 
-      <section id="why-nat" class="why-nat reveal reveal-up">
-        <div class="why-nat-copy">
-          <p class="section-label">Why Nat</p>
-          <h2>We don't just list homes. We <span class="text-pop">market</span> them.</h2>
-          <p class="lead">
-            Most agents rely on the MLS and hope the right buyer shows up. Nat
-            uses strategy, presentation, and digital reach to create stronger
-            demand and clearer guidance.
-          </p>
-          <div class="why-grid">
-            <article class="micro-card reveal reveal-up" style="--delay: 0.04s">
-              <strong>Professional presentation</strong>
-              <span>Listings that feel polished and memorable.</span>
-            </article>
-            <article class="micro-card reveal reveal-up" style="--delay: 0.08s">
-              <strong>Targeted digital reach</strong>
-              <span>Marketing designed to reach the right people.</span>
-            </article>
-            <article class="micro-card reveal reveal-up" style="--delay: 0.12s">
-              <strong>Casper local knowledge</strong>
-              <span>Advice grounded in what actually moves here.</span>
-            </article>
-            <article class="micro-card reveal reveal-up" style="--delay: 0.16s">
-              <strong>Clear communication</strong>
-              <span>Less confusion, better next steps, faster action.</span>
-            </article>
-          </div>
+      <footer class="shell site-footer">
+        <div class="footer-brand">
+          <img src="./logo.png" alt="Steinhoff and Co logo" />
+          <span>Steinhoff &amp; Co.</span>
         </div>
-        <div class="why-image">
-          <img
-            src="./224A0393 copy.webp"
-            alt="Nat Steinhoff standing inside a Casper home"
-          />
+        <p>Casper real estate guidance for buyers, sellers, and investors.</p>
+        <div class="footer-links">
+          <a href="#book">Book a Meeting</a>
+          <a href="tel:+13102814595">310.281.4595</a>
+          <a href="mailto:hello@mrcasper.com">hello@mrcasper.com</a>
         </div>
-      </section>
-
-      <section id="proof" class="proof reveal reveal-up">
-        <div class="section-heading">
-          <p class="section-label">Proof</p>
-          <h2>What people need most is clarity, trust, and a strong plan.</h2>
-        </div>
-        <div class="proof-grid">
-          <article class="proof-card micro-card reveal reveal-up" style="--delay: 0.04s">
-            <strong>Local-first guidance</strong>
-            <span>Advice grounded in Casper, not generic scripts.</span>
-          </article>
-          <article class="proof-card micro-card reveal reveal-up" style="--delay: 0.08s">
-            <strong>High-touch experience</strong>
-            <span>Clear communication from first click to final decision.</span>
-          </article>
-          <article class="proof-card proof-card-accent micro-card reveal reveal-up" style="--delay: 0.12s">
-            <strong>Modern marketing edge</strong>
-            <span>Video and digital campaigns built to create real demand.</span>
-          </article>
-        </div>
-        <div class="testimonial-grid">
-          <article class="testimonial-card reveal reveal-up">
-            <p>"Great experience from start to finish."</p>
-          </article>
-          <article class="testimonial-card reveal reveal-up" style="--delay: 0.08s">
-            <p>"Helped us navigate everything clearly."</p>
-          </article>
-          <article class="testimonial-card reveal reveal-up" style="--delay: 0.12s">
-            <p>"Would absolutely work with Nat again."</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="final-cta reveal reveal-up">
-        <div class="final-cta-copy">
-          <p class="section-label">Ready When You Are</p>
-          <h2>Book the meeting. Get the next step.</h2>
-        </div>
-        <a class="button button-primary final-cta-button" href="#book">Book a Meeting</a>
-      </section>
+      </footer>
     </main>
 
     <script src="./script.js"></script>
